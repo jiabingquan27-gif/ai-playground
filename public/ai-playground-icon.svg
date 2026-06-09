@@ -1,0 +1,22 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="256" height="256" rx="56" fill="#07070A"/>
+  <circle cx="70" cy="58" r="44" fill="#5EEAD4" fill-opacity="0.22"/>
+  <circle cx="198" cy="74" r="48" fill="#FF6B6B" fill-opacity="0.2"/>
+  <circle cx="132" cy="210" r="54" fill="#FACC15" fill-opacity="0.16"/>
+  <path d="M49 176C58 116 87 74 128 74C169 74 198 116 207 176" stroke="url(#arch)" stroke-width="18" stroke-linecap="round"/>
+  <path d="M80 176C87 132 104 106 128 106C152 106 169 132 176 176" stroke="#F8FAFC" stroke-width="12" stroke-linecap="round" stroke-opacity="0.9"/>
+  <path d="M64 176H192" stroke="#5EEAD4" stroke-width="14" stroke-linecap="round"/>
+  <path d="M91 176V203" stroke="#F8FAFC" stroke-width="10" stroke-linecap="round" stroke-opacity="0.92"/>
+  <path d="M128 176V213" stroke="#F8FAFC" stroke-width="10" stroke-linecap="round" stroke-opacity="0.92"/>
+  <path d="M165 176V203" stroke="#F8FAFC" stroke-width="10" stroke-linecap="round" stroke-opacity="0.92"/>
+  <path d="M128 39L135 55L152 62L135 69L128 85L121 69L104 62L121 55L128 39Z" fill="#FACC15"/>
+  <path d="M79 88L83 98L94 102L83 106L79 116L75 106L64 102L75 98L79 88Z" fill="#FF6B6B"/>
+  <path d="M181 104L185 113L195 117L185 121L181 131L177 121L167 117L177 113L181 104Z" fill="#5EEAD4"/>
+  <defs>
+    <linearGradient id="arch" x1="49" y1="74" x2="207" y2="176" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5EEAD4"/>
+      <stop offset="0.48" stop-color="#FACC15"/>
+      <stop offset="1" stop-color="#FF6B6B"/>
+    </linearGradient>
+  </defs>
+</svg>
